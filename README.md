@@ -78,11 +78,14 @@ Follow these steps to get the project running locally.
 
 ## 📸 App Demonstration
 
+### Video Walkthrough
+![Kloudius Demo](./demo/Video_Walkthrough.mov)
+
 | Login Screen | Signup Screen | Home Screen |
 | :---: | :---: | :---: |
-| ![Login](https://via.placeholder.com/300x600?text=Login+Screen) | ![Signup](https://via.placeholder.com/300x600?text=Signup+Screen) | ![Home](https://via.placeholder.com/300x600?text=Home+Screen) |
+| ![Login](./demo/Login_Screen.png) | ![Signup](./demo/Signup_Screen.png) | ![Home](./demo/Home_Screen.png) |
 
-*(Note: Replace placeholders with actual screenshots from your device/emulator)*
+*(Note: The video above demonstrates the full authentication flow. Key screens are also shown above.)*
 
 ---
 
