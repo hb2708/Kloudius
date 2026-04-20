@@ -79,11 +79,14 @@ Follow these steps to get the project running locally.
 ## 📸 App Demonstration
 
 ### Video Walkthrough
-![Kloudius Demo](./demo/Video_Walkthrough.mov)
+<video src="demo/Video_Walkthrough.mp4" width="100%" controls autoplay muted loop playsinline></video>
+
+> [!TIP]
+> If the video doesn't play automatically, you can [view it directly here](./demo/Video_Walkthrough.mp4).
 
 | Login Screen | Signup Screen | Home Screen |
 | :---: | :---: | :---: |
-| ![Login](./demo/Login_Screen.png) | ![Signup](./demo/Signup_Screen.png) | ![Home](./demo/Home_Screen.png) |
+| ![Login](demo/Login_Screen.png) | ![Signup](demo/Signup_Screen.png) | ![Home](demo/Home_Screen.png) |
 
 *(Note: The video above demonstrates the full authentication flow. Key screens are also shown above.)*
 
